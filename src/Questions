@@ -1,0 +1,113 @@
+// =======================
+// LEVEL 1: BASICS
+// =======================
+
+// Q1. Create an ArrayList<String>
+// Add 5 names and print using:
+// 1. for loop
+// 2. for-each loop
+
+
+// Q2. Perform basic operations:
+// - Add elements
+// - Get element at index 2
+// - Update element at index 1
+// - Remove element at index 3
+
+
+// Q3. Check:
+// - If list contains "Java"
+// - Print size of list
+
+
+// Q4. Understand removal:
+// ArrayList<Integer> list = new ArrayList<>();
+// list.add(10);
+// list.add(20);
+// list.add(30);
+// list.remove(1);
+// What gets removed?
+// Modify code to remove value 20 instead
+
+
+
+// =======================
+// LEVEL 2: INTERMEDIATE
+// =======================
+
+// Q5. Reverse a list without using Collections.reverse()
+// Input: [1,2,3,4,5]
+// Output: [5,4,3,2,1]
+
+
+// Q6. Find maximum element in a list
+
+
+// Q7. Remove duplicates using ArrayList only (no Set)
+// Input: [1,2,2,3,4,4,5]
+// Output: [1,2,3,4,5]
+
+
+// Q8. Count frequency of a number
+// Input: [1,2,2,3,2,4]
+// Find frequency of 2
+
+
+// Q9. Copy elements from one ArrayList to another
+
+
+// Q10. Convert array to ArrayList
+// int[] arr = {1,2,3,4};
+
+
+
+// =======================
+// LEVEL 3: IMPORTANT
+// =======================
+
+// Q11. Remove even numbers safely (avoid ConcurrentModificationException)
+// Input: [1,2,3,4,5,6]
+// Output: [1,3,5]
+
+
+// Q12. Find second largest element
+// Input: [10,20,5,30,25]
+// Output: 25
+
+
+// Q13. Rotate list right by 1
+// Input: [1,2,3,4]
+// Output: [4,1,2,3]
+
+
+// Q14. Merge two ArrayLists
+// Input: [1,2,3] and [4,5,6]
+// Output: [1,2,3,4,5,6]
+
+
+// Q15. Check if list is palindrome
+// Input: [1,2,3,2,1]
+// Output: true
+
+
+
+// =======================
+// CONCEPT QUESTIONS
+// =======================
+
+// Q16. Why is ArrayList get() O(1)?
+
+
+// Q17. Why is remove() O(n)?
+
+
+// Q18. Difference between:
+// - Arrays.asList()
+// - List.of()
+// - new ArrayList<>()
+
+
+// Q19. What happens internally when capacity is exceeded?
+
+
+// Q20. Why ArrayList is not synchronized?
