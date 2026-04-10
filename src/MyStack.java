@@ -17,7 +17,7 @@ public class MyStack {
 
         //Searching starts from top , with first index = 1
         System.out.println("24 is present at location :"+stack.search(24));
-        System.out.println(stack.search(11)); //returns -1 if not6 present
+        System.out.println(stack.search(11)); //returns -1 if not present
 
        System.out.println(stack.capacity());
         stack.setSize(15); // Increase size of stack
